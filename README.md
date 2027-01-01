@@ -62,5 +62,5 @@ All-in-one full-stack placement preparation platform built with **Angular 21**, 
 
 ### 🎯 Currently Focused On
 - Shipping full-stack features with clean architecture, JWT/OTP security, resilient AI integrations, and real-time SignalR communication.
-- Strengthening Data Structures & Algorithms problem-solving in **Java** and **C++**.
+- Strengthening Data Structures & Algorithms problem-solving in **Java** .
 - Preparing for **software engineering internships and entry-level full-time roles**.
